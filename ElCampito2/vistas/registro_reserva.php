@@ -13,7 +13,7 @@
             <h3>Registrar reserva</h3>
             <p>Complete la información para reservar una cancha</p>
         </header>
-        <form id="formRegistro">
+        <form id="formRegistro" method="POST" action="index.php?accion=registrar_reserva">
             <div class="campo">
                 <label for="usuario">Usuario</label>
                 <select id="usuario" name="usuario" required>
